@@ -1,0 +1,114 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    background: #333;
+    color: white;
+    padding: 10px 20px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Hero Section */
+.hero {
+    padding: 50px 20px;
+    background: #f4f4f4;
+}
+
+/* THIS IS THE MAIN FIX */
+.hero-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+
+/* Image */
+.hero-image img {
+    width: 280px;         /* size of the frame */
+    height: 380px;        /* size of the frame */
+    border-radius: 50%;   /* makes it circular */
+    object-fit: cover;    /* ensures the image fills the circle without stretching */
+    object-position: center; /* center the image in the frame */
+    border: 5px solid black; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+
+}
+
+/* Text */
+.hero-text {
+    max-width: 400px;
+}
+
+/* Sections */
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+/* Projects */
+.project {
+    background: #eee;
+    margin: 10px;
+    padding: 15px;
+}
+
+/* Contact Form */
+form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: auto;
+}
+
+input, textarea {
+    margin: 5px 0;
+    padding: 10px;
+}
+
+button {
+    padding: 10px;
+    background: black;
+    color: white;
+    border: none;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: #333;
+    color: white;
+    padding: 10px;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    form {
+        width: 90%;
+    }
+}
